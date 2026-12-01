@@ -1,0 +1,13 @@
+Release Checklist
+
+Before tagging a release:
+1. Run the full test suite and make sure nothing is skipped.
+2. Check that .rag_index.json is not tracked by git.
+3. Verify the CLI works on a clean folder with both ingest and query.
+4. Bump the version in pyproject.toml and update README.md if flags changed.
+
+Default index settings:
+- chunk_size: 400 characters
+- overlap: 80 characters
+- top_k: 3 results
+- supported files: .md and .txt

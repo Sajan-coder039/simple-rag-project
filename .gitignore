@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.rag_index.json
+dist/
+build/
+*.egg-info/
